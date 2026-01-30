@@ -43,8 +43,8 @@ I am currently building my expertise across these three core pillars:
 <br>
 <h3 align="left">Contact Information</h3>
 <p align="left">
-📧Email:<a href="mailto:moyinoluwamercy0@gmail.com">osinoikimoyinoluwa@gmail.com</a><br>
-<a href="https://x.com/OsinoikiM"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=XlogoColor=white"alt="X">
+📧Email:<a href="mailto:moyinoluwamercy0@gmail.com">osinoikimoyinoluwa@gmail.com</a><br>href
+         <a href="mailto:moyinoluwamercy0@gmail.com">moyinoluwamercy0@gmail.com</a><br>
 </a>
 </p>
 
